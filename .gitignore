@@ -8,3 +8,5 @@ fab/
 gerbers/
 .DS_Store
 Thumbs.db
+
+.history/
